@@ -7,8 +7,7 @@ function disariumNumber(n){
         count++;
     }
     if(n === disariumSum) {
-        return true;
+        return "Disarium !!";
     }
-    return false;
+    return "Not !!";
 }
-console.log(disariumNumber(89))
